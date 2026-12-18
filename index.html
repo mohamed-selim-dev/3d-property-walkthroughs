@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Property Walkthrough Videos | Mohamed Selim</title>
+<meta name="claude:search" content="A portfolio page of AI-made 3D walkthrough videos of villas and apartments. Visitors play each 1080p, 60 fps video and read what the service includes. Warm light page with large video cards, like an architecture showreel.">
+<meta name="description" content="AI-made 3D walkthrough videos for villas and apartments, delivered in 1080p at 60fps.">
+<style>
+  :root{--bg:#f6f3ee;--ink:#1d1b18;--muted:#6b655c;--card:#fff;--line:#e4ddd2;--accent:#8a6a3f}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{max-width:1100px;margin:0 auto;padding:56px 20px 24px}
+  h1{font-size:clamp(28px,4vw,44px);line-height:1.15;margin:0 0 12px;letter-spacing:-.01em}
+  .lead{color:var(--muted);max-width:680px;margin:0 0 20px;font-size:18px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+  .tags li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:14px}
+  main{max-width:1100px;margin:0 auto;padding:8px 20px 40px;display:grid;gap:28px}
+  .work{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+  .meta{padding:16px 20px 20px}
+  .meta h2{margin:0 0 4px;font-size:20px}
+  .meta p{margin:0;color:var(--muted)}
+  .spec{font-size:13px;color:var(--accent);margin-top:8px;letter-spacing:.02em}
+  section.info{max-width:1100px;margin:0 auto;padding:8px 20px 40px;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .box h3{margin:0 0 8px;font-size:17px}
+  .box ul{margin:0;padding-left:18px;color:var(--muted)}
+  footer{max-width:1100px;margin:0 auto;padding:0 20px 56px;color:var(--muted)}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+  <h1>3D Property Walkthrough Videos</h1>
+  <p class="lead">Short cinematic walkthroughs for villas and apartments, made from a floor plan, sketch or photos. Delivered in Full HD at a smooth 60 frames per second, ready for listings, ads and social media.</p>
+  <ul class="tags"><li>1080p</li><li>60 fps</li><li>30 seconds</li><li>Music included</li><li>Fast delivery</li></ul>
+</header>
+
+<main>
+  <article class="work">
+    <video controls playsinline preload="metadata" poster="img/villa_japandi.jpg" src="videos/villa_japandi.mp4"></video>
+    <div class="meta">
+      <h2>Japandi Villa</h2>
+      <p>From the living room out to the terrace and infinity pool, ending with an aerial reveal at sunset.</p>
+      <div class="spec">1920×1080 · 60 fps · 30 s</div>
+    </div>
+  </article>
+  <article class="work">
+    <video controls playsinline preload="metadata" poster="img/villa_mediterranean.jpg" src="videos/villa_mediterranean.mp4"></video>
+    <div class="meta">
+      <h2>Mediterranean Villa</h2>
+      <p>White-washed villa by the sea, from the garden and pool to arched living rooms with open sea views.</p>
+      <div class="spec">1920×1080 · 60 fps · 32 s</div>
+    </div>
+  </article>
+  <article class="work">
+    <video controls playsinline preload="metadata" poster="img/apartment_modern.jpg" src="videos/apartment_modern.mp4"></video>
+    <div class="meta">
+      <h2>Modern Apartment</h2>
+      <p>Open kitchen and dining with walnut wood, black accents and evening light.</p>
+      <div class="spec">1920×1080 · 60 fps · 32 s</div>
+    </div>
+  </article>
+  <article class="work">
+    <video controls playsinline preload="metadata" poster="img/apartment_classic.jpg" src="videos/apartment_classic.mp4"></video>
+    <div class="meta">
+      <h2>Classic Apartment</h2>
+      <p>Neoclassical interior with wall panels, gold details and a crystal chandelier.</p>
+      <div class="spec">1920×1080 · 60 fps · 32 s</div>
+    </div>
+  </article>
+</main>
+
+<section class="info">
+  <div class="box">
+    <h3>Who it's for</h3>
+    <ul><li>Real estate agents and developers</li><li>Interior designers</li><li>Property listings and social media ads</li></ul>
+  </div>
+  <div class="box">
+    <h3>What you send me</h3>
+    <ul><li>A floor plan, sketch or photos of the unit</li><li>The style you want (modern, Japandi, classic)</li><li>Optional: your logo, music or text</li></ul>
+  </div>
+  <div class="box">
+    <h3>What you get</h3>
+    <ul><li>A 15 to 60 second walkthrough</li><li>1080p, 60 fps MP4 with music</li><li>Vertical version for Reels and TikTok on request</li></ul>
+  </div>
+</section>
+
+<footer>
+  <p>Made with Wan 2.2 in ComfyUI, finished with FFmpeg. To order, message me on Khamsat or Mostaql.</p>
+  <p><a href="https://github.com/mohamed-selim-dev">More of my work on GitHub</a></p>
+</footer>
+<script>
+{
+  const frames = v => {
+    if (v.getVideoPlaybackQuality) return v.getVideoPlaybackQuality().totalVideoFrames;
+    if ('webkitDecodedFrameCount' in v) return v.webkitDecodedFrameCount;
+    return -1;
+  };
+  const fallback = v => {
+    if (v.dataset.fb) return;
+    v.dataset.fb = '1';
+    const t = v.currentTime, playing = !v.paused;
+    v.src = v.getAttribute('src').replace('.mp4', '_30.mp4');
+    v.addEventListener('loadedmetadata', () => { v.currentTime = t; if (playing) v.play().catch(() => {}); }, { once: true });
+  };
+  for (const v of document.querySelectorAll('video')) {
+    v.addEventListener('error', () => fallback(v));
+    v.addEventListener('playing', () => {
+      setTimeout(() => { if (!v.paused && v.currentTime > 0.8 && frames(v) === 0) fallback(v); }, 1500);
+    });
+  }
+}
+</script>
+</body>
+</html>
